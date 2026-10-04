@@ -5,7 +5,7 @@ I’m a backend engineer with over 10+ years of experience in *Python*, dating b
 These days, I prefer working with *Golang*.
 
 ### 🔧 Technologies I work with
-- **Languages**: Go, Python, React
+- **Languages**: Rust, Go, Python, React
 - **Frameworks**: GIN, FastAPI, Flask
 - **DevOps**: Docker, GCP, DigitalOcean
 - **Databases**: MongoDB, Redis
